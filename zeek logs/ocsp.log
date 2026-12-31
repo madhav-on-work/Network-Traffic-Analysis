@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ocsp
+#open	2026-12-31-08-18-52
+#fields	ts	id	hashAlgorithm	issuerNameHash	issuerKeyHash	serialNumber	certStatus	revoketime	revokereason	thisUpdate	nextUpdate
+#types	time	string	string	string	string	string	string	time	string	time	time
+1798704497.496369	FVusvR1eQe589ce8j3	sha1	CE1926B22AF5A6FC3CA5AC90D2D7E6B88512D118	389B2CE59C4F9DC21461EAE944108D70494BEA5B	61000D946404CFCB311F4244640000000D9464	good	-	-	1798387408.000000	1798992208.000000
+#close	2026-12-31-08-18-52

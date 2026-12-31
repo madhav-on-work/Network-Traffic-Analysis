@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	x509
+#open	2026-12-31-08-18-52
+#fields	ts	fingerprint	certificate.version	certificate.serial	certificate.subject	certificate.issuer	certificate.not_valid_before	certificate.not_valid_after	certificate.key_alg	certificate.sig_alg	certificate.key_type	certificate.key_length	certificate.exponent	certificate.curve	san.dns	san.uri	san.email	san.ip	basic_constraints.ca	basic_constraints.path_len	host_cert	client_cert
+#types	time	string	count	string	string	string	time	time	string	string	string	count	string	string	vector[string]	vector[string]	vector[string]	vector[addr]	bool	count	bool	bool
+1798704497.496362	8ce4e7cb3407f2fb0dacf8caa9bac4e1afc071add31407143041ed8d960f18b8	3	61000D946404CFCB311F4244640000000D9464	CN=catalog.gamepass.com,O=Microsoft Corporation,L=Redmond,ST=WA,C=US	CN=Microsoft TLS G2 ECC CA OCSP 06,O=Microsoft Corporation,C=US	1797868288.000000	1814975488.000000	id-ecPublicKey	ecdsa-with-SHA384	ecdsa	256	-	prime256v1	catalog-beta.gamepass.com,catalog-dev.gamepass.com,catalog-ppe.gamepass.com,catalog.gamepass.com	-	-	-	F	-	T	F
+1798704497.496362	27b122bc1dbe12c88b1acbebc33030bdbccf4de724ec8e82266513d0797c097a	3	33000000066FA24C31C3956FAB000000000006	CN=Microsoft TLS G2 ECC CA OCSP 06,O=Microsoft Corporation,C=US	CN=Microsoft TLS ECC Root G2,O=Microsoft Corporation,C=US	1754078523.000000	1875211323.000000	id-ecPublicKey	ecdsa-with-SHA384	ecdsa	384	-	secp384r1	-	-	-	-	T	0	F	F
+1798704497.496362	61799e3594f6fa6c9f619031e4a3c9f643fda38c083704a5075e5709a21b1ab7	3	08D3C6D001F26CB5A23F0C7D6A73FFB6	CN=Microsoft TLS ECC Root G2,O=Microsoft Corporation,C=US	CN=DigiCert Global Root G3,OU=www.digicert.com,O=DigiCert Inc,C=US	1747785600.000000	1876607999.000000	id-ecPublicKey	ecdsa-with-SHA384	ecdsa	384	-	secp384r1	-	-	-	-	T	-	F	F
+#close	2026-12-31-08-18-52

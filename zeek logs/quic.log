@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	quic
+#open	2026-12-31-08-18-52
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	client_initial_dcid	client_scid	server_scid	server_name	client_protocol	history
+#types	time	string	addr	port	addr	port	string	string	string	string	string	string	string
+1798704497.453134	CXfbIJ1iQ676EC03F1	192.168.1.4	54765	172.217.117.4	443	1	de9cfb26d88f9677	(empty)	fe9cfb26d88f9677	optimizationguide-pa.googleapis.com	h3	IIISZiiiiishooHOOoOo
+1798704515.230964	CF3HPy4SkYWFSlzDbb	192.168.1.4	57885	35.190.80.1	443	1	a798524f3e546d50	(empty)	e798524f3e546d50	a.nel.cloudflare.com	h3	IISiiishoIHOOooOoO
+#close	2026-12-31-08-18-52
